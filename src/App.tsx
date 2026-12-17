@@ -10,8 +10,8 @@ import { ProtectedRoute } from './app/routes/ProtectedRoute';
 import { MyOrdersPage } from './pages/MyOrdersPage';
 import { AdminDashboardPage } from './pages/AdminDashboardPage';
 import { CartDrawer } from './features/orders/components/CartDrawer';
-import { useToast } from './shared/components/ToastProvider';
 import { useCart } from './features/orders/context/useCart';
+import { useToast } from './shared/components/useToast';
 
 function AppShell() {
   const { user, isAuthenticated, isAdmin, logout } = useAuth();
