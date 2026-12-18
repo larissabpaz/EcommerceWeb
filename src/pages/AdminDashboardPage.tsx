@@ -9,7 +9,7 @@ import { Button } from '../shared/components/Button';
 import { Pagination } from '../shared/components/Pagination';
 import { getApiErrorMessage } from '../shared/api/httpClient';
 import type { ProductResponse } from '../features/products/types/product.types';
-import { useToast } from '../shared/components/ToastProvider';
+import { useToast } from '../shared/components/useToast';
 
 export function AdminDashboardPage() {
   const [pageNumber, setPageNumber] = useState(1);

@@ -5,8 +5,8 @@ import { ProductCard } from '../features/products/components/ProductCard';
 import { Pagination } from '../shared/components/Pagination';
 import { useDebounce } from '../shared/hooks/useDebounce';
 import type { ProductFilterParams } from '../features/products/types/product.types';
-import { useToast } from '../shared/components/ToastProvider';
 import { useCart } from '../features/orders/context/useCart';
+import { useToast } from '../shared/components/useToast';
 
 const INITIAL_FILTERS: ProductFilterParams = {
   search: '',

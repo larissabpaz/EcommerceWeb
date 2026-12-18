@@ -6,8 +6,8 @@ import { useAuth } from '../../auth/hooks/useAuth';
 import { formatCurrency } from '../../../shared/utils/formatters';
 import { Button } from '../../../shared/components/Button';
 import { getApiErrorMessage } from '../../../shared/api/httpClient';
-import { useToast } from '../../../shared/components/ToastProvider';
 import { useCart } from '../context/useCart';
+import { useToast } from '../../../shared/components/useToast';
 
 interface CartDrawerProps {
   isOpen: boolean;
